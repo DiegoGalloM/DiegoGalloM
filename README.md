@@ -133,48 +133,45 @@ Sunday                   129 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      31 mins             ██████████░░░░░░░░░░░░░░░   39.94 % 
-TypeScript               13 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.77 % 
-C                        11 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-Markdown                 9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.97 % 
-Objective-C              6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
+C++                      1 hr 33 mins        ██████████████████░░░░░░░   72.43 % 
+C                        18 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
+Text                     7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
+Objective-C              6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
+HTTP                     2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
 
 🔥 Editors: 
-VS Code                  46 mins             ███████████████░░░░░░░░░░   59.15 % 
-Claude Code              22 mins             ███████░░░░░░░░░░░░░░░░░░   29.22 % 
-Copilot CLI              9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
+VS Code                  1 hr 58 mins        ███████████████████████░░   91.58 % 
+Copilot CLI              10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
 
 🐱‍💻 Projects: 
-VS-Code                  51 mins             ████████████████░░░░░░░░░   65.77 % 
-enlaza-mvp               22 mins             ███████░░░░░░░░░░░░░░░░░░   29.22 % 
-Base de datos en nube    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.01 % 
+VS-Code                  2 hrs 5 mins        ████████████████████████░   96.95 % 
+Base de datos en nube    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
+enlaza-mvp               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
-Windows                  1 hr 18 mins        █████████████████████████   100.00 % 
+Windows                  2 hrs 9 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 mins (44.11%)
+⏱ AI Coding Time: 14 mins (10.92%)
 
-✍️ 794 lines written by AI, 109 lines written by hand (87.93% AI-written)
+✍️ 0 lines written by AI, 270 lines written by hand (0.0% AI-written)
 
-🔤 216,204 Input Tokens, 40,629 Output Tokens
+🔤 158,680 Input Tokens, 0 Output Tokens
 
-💵 $2.04 Estimated AI Cost This Week
+💵 $0.04 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 4 AI Prompts
+🧠 3 AI Sessions, 5 AI Prompts
 
-Opus                     801 lines           █████████████████████████   100.00 % 
-Code                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 87.93% of written lines came from AI
-📝 Concise Prompter — average 115 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
-🚀 High AI Trust — 13.5% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 80 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -182,7 +179,7 @@ GPT                      0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 01:38:03 UTC
+ Last Updated on 28/11/2026 23:56:35 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
