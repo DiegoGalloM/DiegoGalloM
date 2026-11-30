@@ -86,19 +86,19 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-122%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-124%20hrs%2020%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-74%20hrs%2052%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-74%20hrs%2056%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.44%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.54%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 306.0 kB Used in GitHub's Storage 
+> 📦 307.7 kB Used in GitHub's Storage 
  > 
-> 🏆 500 Contributions in the Year 2026
+> 🏆 504 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -109,21 +109,21 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1010 commits        ███████████░░░░░░░░░░░░░░   43.57 % 
-🌆 Daytime                719 commits         ████████░░░░░░░░░░░░░░░░░   31.02 % 
-🌃 Evening                489 commits         █████░░░░░░░░░░░░░░░░░░░░   21.10 % 
+🌞 Morning                1011 commits        ███████████░░░░░░░░░░░░░░   43.54 % 
+🌆 Daytime                722 commits         ████████░░░░░░░░░░░░░░░░░   31.09 % 
+🌃 Evening                489 commits         █████░░░░░░░░░░░░░░░░░░░░   21.06 % 
 🌙 Night                  100 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.31 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   405 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.47 % 
-Tuesday                  470 commits         █████░░░░░░░░░░░░░░░░░░░░   20.28 % 
-Wednesday                259 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.17 % 
-Thursday                 325 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.02 % 
-Friday                   448 commits         █████░░░░░░░░░░░░░░░░░░░░   19.33 % 
-Saturday                 282 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.17 % 
-Sunday                   129 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.57 % 
+Monday                   405 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.44 % 
+Tuesday                  470 commits         █████░░░░░░░░░░░░░░░░░░░░   20.24 % 
+Wednesday                259 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.15 % 
+Thursday                 325 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.00 % 
+Friday                   448 commits         █████░░░░░░░░░░░░░░░░░░░░   19.29 % 
+Saturday                 282 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.14 % 
+Sunday                   133 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
 ```
 
 
@@ -146,7 +146,6 @@ Copilot CLI              10 mins             ██░░░░░░░░░�
 🐱‍💻 Projects: 
 VS-Code                  2 hrs 5 mins        ████████████████████████░   96.95 % 
 Base de datos en nube    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
-enlaza-mvp               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 💻 Operating System: 
 Windows                  2 hrs 9 mins        █████████████████████████   100.00 % 
@@ -163,7 +162,7 @@ Windows                  2 hrs 9 mins        ███████████�
 
 💵 $0.04 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 5 AI Prompts
+🧠 2 AI Sessions, 5 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
@@ -179,7 +178,7 @@ GPT                      0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 23:56:35 UTC
+ Last Updated on 30/11/2026 00:41:45 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
