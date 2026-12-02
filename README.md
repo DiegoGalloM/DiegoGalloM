@@ -86,9 +86,9 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-124%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-125%20hrs%2032%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-74%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-75%20hrs%2048%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -133,49 +133,47 @@ Sunday                   133 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      2 hrs 18 mins       ██████████████████░░░░░░░   73.96 % 
-C                        18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
-Text                     15 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 % 
-Objective-C              6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
-Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
+C++                      2 hrs 24 mins       █████████████████████░░░░   83.12 % 
+Text                     17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.89 % 
+C                        6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.76 % 
+Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 33 mins       █████████████████████░░░░   82.05 % 
-Copilot CLI              17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.18 % 
-Claude Code              16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
+VS Code                  2 hrs 25 mins       █████████████████████░░░░   84.06 % 
+Claude Code              16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.48 % 
+Copilot CLI              11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.46 % 
 Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-VS-Code                  2 hrs 17 mins       ██████████████████░░░░░░░   73.63 % 
-TC1031-Act1.3            43 mins             ██████░░░░░░░░░░░░░░░░░░░   23.38 % 
-Base de datos en nube    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
-Dev                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
+VS-Code                  2 hrs 6 mins        ██████████████████░░░░░░░   72.89 % 
+TC1031-Act1.3            43 mins             ██████░░░░░░░░░░░░░░░░░░░   25.31 % 
+Dev                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
 
 💻 Operating System: 
-Windows                  3 hrs 7 mins        █████████████████████████   100.00 % 
+Windows                  2 hrs 53 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 1 min (32.94%)
+⏱ AI Coding Time: 55 mins (32.21%)
 
-✍️ 79 lines written by AI, 327 lines written by hand (19.46% AI-written)
+✍️ 205 lines written by AI, 256 lines written by hand (44.47% AI-written)
 
-🔤 296,640 Input Tokens, 156,144 Output Tokens
+🔤 252,789 Input Tokens, 162,364 Output Tokens
 
-💵 $0.71 Estimated AI Cost This Week
+💵 $0.69 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 19 AI Prompts
+🧠 4 AI Sessions, 17 AI Prompts
 
-Sonnet                   79 lines            █████████████████████████   100.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      126 lines           ███████████████░░░░░░░░░░   61.46 % 
+Sonnet                   79 lines            ██████████░░░░░░░░░░░░░░░   38.54 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 19.46% of written lines came from AI
-📝 Concise Prompter — average 247 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 83.4% of changed lines were hand-edited
+⚖️ Balanced with AI — 44.47% of written lines came from AI
+📝 Concise Prompter — average 274 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 61.32% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -183,7 +181,7 @@ GPT                      0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 01/12/2026 08:42:55 UTC
+ Last Updated on 02/12/2026 15:18:31 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
