@@ -133,49 +133,49 @@ Sunday                   133 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      2 hrs 24 mins       ████████████████████░░░░░   81.31 % 
-Text                     17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
-C                        6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.68 % 
-Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.16 % 
-Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
+C++                      1 hr 1 min          ███████████████████░░░░░░   76.20 % 
+Text                     9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.18 % 
+Other                    5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.88 % 
+Python                   1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
+HTTP                     1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   02.34 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 29 mins       █████████████████████░░░░   84.40 % 
-Claude Code              16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.27 % 
-Copilot CLI              11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
+VS Code                  55 mins             █████████████████░░░░░░░░   67.69 % 
+Claude Code              16 mins             █████░░░░░░░░░░░░░░░░░░░░   20.20 % 
+Copilot CLI              9 mins              ███░░░░░░░░░░░░░░░░░░░░░░   12.11 % 
 Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-VS-Code                  2 hrs 6 mins        ██████████████████░░░░░░░   71.31 % 
-TC1031-Act1.3            43 mins             ██████░░░░░░░░░░░░░░░░░░░   24.76 % 
-API_Sensores_BDnube      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
-Dev                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
+TC1031-Act1.3            43 mins             █████████████░░░░░░░░░░░░   53.93 % 
+VS-Code                  30 mins             █████████░░░░░░░░░░░░░░░░   37.50 % 
+API_Sensores_BDnube      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
+Dev                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.83 % 
 
 💻 Operating System: 
-Windows                  2 hrs 57 mins       █████████████████████████   100.00 % 
+Windows                  1 hr 21 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 55 mins (31.51%)
+⏱ AI Coding Time: 51 mins (63.37%)
 
-✍️ 205 lines written by AI, 257 lines written by hand (44.37% AI-written)
+✍️ 205 lines written by AI, 58 lines written by hand (77.95% AI-written)
 
-🔤 252,789 Input Tokens, 162,364 Output Tokens
+🔤 167,891 Input Tokens, 162,364 Output Tokens
 
 💵 $0.69 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 17 AI Prompts
+🧠 3 AI Sessions, 15 AI Prompts
 
 GPT                      126 lines           ███████████████░░░░░░░░░░   61.46 % 
 Sonnet                   79 lines            ██████████░░░░░░░░░░░░░░░   38.54 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 44.37% of written lines came from AI
-📝 Concise Prompter — average 274 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 61.47% of changed lines were hand-edited
+🤖 AI-Driven — 77.95% of written lines came from AI
+📝 Concise Prompter — average 305 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🚀 High AI Trust — 23.22% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -183,7 +183,7 @@ Sonnet                   79 lines            ██████████░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 05/12/2026 01:17:45 UTC
+ Last Updated on 06/12/2026 00:30:56 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
