@@ -86,44 +86,44 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-125%20hrs%2036%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-127%20hrs%2021%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-75%20hrs%2048%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.75%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.76%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 310.6 kB Used in GitHub's Storage 
+> 📦 313.5 kB Used in GitHub's Storage 
  > 
-> 🏆 506 Contributions in the Year 2026
+> 🏆 530 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
 > 📜 12 Public Repositories 
  > 
-> 🔑 12 Private Repositories 
+> 🔑 13 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1012 commits        ███████████░░░░░░░░░░░░░░   43.55 % 
-🌆 Daytime                722 commits         ████████░░░░░░░░░░░░░░░░░   31.07 % 
-🌃 Evening                489 commits         █████░░░░░░░░░░░░░░░░░░░░   21.04 % 
-🌙 Night                  101 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
+🌞 Morning                1035 commits        ███████████░░░░░░░░░░░░░░   43.74 % 
+🌆 Daytime                733 commits         ████████░░░░░░░░░░░░░░░░░   30.98 % 
+🌃 Evening                492 commits         █████░░░░░░░░░░░░░░░░░░░░   20.79 % 
+🌙 Night                  106 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   407 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
-Tuesday                  470 commits         █████░░░░░░░░░░░░░░░░░░░░   20.22 % 
-Wednesday                259 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-Thursday                 325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
-Friday                   448 commits         █████░░░░░░░░░░░░░░░░░░░░   19.28 % 
-Saturday                 282 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
-Sunday                   133 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.72 % 
+Monday                   426 commits         █████░░░░░░░░░░░░░░░░░░░░   18.01 % 
+Tuesday                  477 commits         █████░░░░░░░░░░░░░░░░░░░░   20.16 % 
+Wednesday                269 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.37 % 
+Thursday                 325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
+Friday                   453 commits         █████░░░░░░░░░░░░░░░░░░░░   19.15 % 
+Saturday                 282 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.92 % 
+Sunday                   134 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
 ```
 
 
@@ -133,50 +133,50 @@ Sunday                   133 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      2 hrs 42 mins       ██████████████████████░░░   87.25 % 
-Text                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
-Other                    5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
-JavaScript               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
-Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
+C++                      1 hr 57 mins        ███████████████████████░░   92.50 % 
+JavaScript               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
+Python                   1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.53 % 
+HTTP                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.49 % 
+Text                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 40 mins       █████████████████████░░░░   85.90 % 
-Claude Code              16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
-Copilot CLI              9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.28 % 
+VS Code                  2 hrs 3 mins        ████████████████████████░   97.23 % 
+Copilot CLI              3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
+Claude Code              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-VS-Code                  2 hrs 11 mins       ██████████████████░░░░░░░   70.36 % 
-TC1031-Act1.3            43 mins             ██████░░░░░░░░░░░░░░░░░░░   23.53 % 
-Website-VantTec          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
-API_Sensores_BDnube      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.07 % 
-Dev                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+VS-Code                  1 hr 58 mins        ███████████████████████░░   93.14 % 
+Website-VantTec          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 % 
+API_Sensores_BDnube      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+Dev                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
+TC1031-Act1.3            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 💻 Operating System: 
-Windows                  3 hrs 6 mins        █████████████████████████   100.00 % 
+Windows                  2 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 51 mins (27.65%)
+⏱ AI Coding Time: 3 mins (3.1%)
 
-✍️ 205 lines written by AI, 191 lines written by hand (51.77% AI-written)
+✍️ 126 lines written by AI, 134 lines written by hand (48.46% AI-written)
 
-🔤 167,891 Input Tokens, 162,364 Output Tokens
+🔤 29,931 Input Tokens, 6,220 Output Tokens
 
-💵 $0.69 Estimated AI Cost This Week
+💵 $0.23 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 15 AI Prompts
+🧠 1 AI Sessions, 1 AI Prompts
 
-GPT                      126 lines           ███████████████░░░░░░░░░░   61.46 % 
-Sonnet                   79 lines            ██████████░░░░░░░░░░░░░░░   38.54 % 
+GPT                      126 lines           ████████████████░░░░░░░░░   65.97 % 
+Sonnet                   65 lines            █████████░░░░░░░░░░░░░░░░   34.03 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 51.77% of written lines came from AI
-📝 Concise Prompter — average 305 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🔍 Hands-On Reviewer — 55.63% of changed lines were hand-edited
+⚖️ Balanced with AI — 48.46% of written lines came from AI
+📝 Concise Prompter — average 283 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🔍 Hands-On Reviewer — 60.99% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -184,7 +184,7 @@ Sonnet                   79 lines            ██████████░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 07/12/2026 00:35:10 UTC
+ Last Updated on 08/12/2026 06:15:48 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
