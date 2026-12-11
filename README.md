@@ -86,9 +86,9 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-127%20hrs%2044%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-127%20hrs%2053%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-76%20hrs%2011%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-76%20hrs%2015%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -133,49 +133,47 @@ Sunday                   134 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      1 hr 49 mins        ███████████████████░░░░░░   75.63 % 
-Markdown                 23 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.18 % 
-JavaScript               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
-Other                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.36 % 
-Python                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+C++                      1 hr 49 mins        ███████████████████░░░░░░   77.70 % 
+Markdown                 23 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.62 % 
+JavaScript               4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
+Other                    3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.42 % 
+Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 🔥 Editors: 
-VS Code                  2 hrs               █████████████████████░░░░   83.20 % 
-Claude Code              23 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
-Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
-Copilot                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+VS Code                  1 hr 56 mins        █████████████████████░░░░   82.81 % 
+Claude Code              23 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
+Copilot CLI              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
 
 🐱‍💻 Projects: 
-VS-Code                  1 hr 49 mins        ███████████████████░░░░░░   75.63 % 
-SMALC-AD26               27 mins             █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
-Website-VantTec          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.05 % 
-API_Sensores_BDnube      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
+VS-Code                  1 hr 49 mins        ███████████████████░░░░░░   77.70 % 
+SMALC-AD26               27 mins             █████░░░░░░░░░░░░░░░░░░░░   19.17 % 
+Website-VantTec          4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.13 % 
 
 💻 Operating System: 
-Windows                  2 hrs 24 mins       █████████████████████████   100.00 % 
+Windows                  2 hrs 20 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 27 mins (19.27%)
+⏱ AI Coding Time: 27 mins (19.79%)
 
-✍️ 196 lines written by AI, 172 lines written by hand (53.26% AI-written)
+✍️ 196 lines written by AI, 171 lines written by hand (53.41% AI-written)
 
 🔤 162,629 Input Tokens, 38,094 Output Tokens
 
-💵 $1.41 Estimated AI Cost This Week
+💵 $1.18 Estimated AI Cost This Week
 
 🧠 3 AI Sessions, 4 AI Prompts
 
-Sonnet                   261 lines           █████████████████████████   100.00 % 
+Sonnet                   196 lines           █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 53.26% of written lines came from AI
+⚖️ Balanced with AI — 53.41% of written lines came from AI
 📝 Concise Prompter — average 60 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 54.63% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 54.42% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -183,7 +181,7 @@ GPT                      0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 07:52:57 UTC
+ Last Updated on 11/12/2026 09:25:22 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
