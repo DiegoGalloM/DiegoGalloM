@@ -86,9 +86,9 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-130%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-132%20hrs%2038%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-77%20hrs%2019%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-77%20hrs%2034%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -133,48 +133,48 @@ Sunday                   134 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      4 hrs 36 mins       ██████████████████████░░░   89.80 % 
-Markdown                 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.60 % 
-JavaScript               4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
-Other                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
+C++                      4 hrs 39 mins       ██████████████████████░░░   87.10 % 
+Markdown                 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
+JavaScript               14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
+Other                    3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
 Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 54 mins       ███████████████████░░░░░░   76.06 % 
-Copilot CLI              40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
-Claude Code              23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
-Copilot                  9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
+VS Code                  3 hrs 52 mins       ██████████████████░░░░░░░   72.54 % 
+Copilot CLI              40 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.61 % 
+Claude Code              37 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.83 % 
+Copilot                  9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
 
 🐱‍💻 Projects: 
-VS-Code                  4 hrs 36 mins       ██████████████████████░░░   89.80 % 
-SMALC-AD26               27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.77 % 
-Website-VantTec          4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+VS-Code                  4 hrs 39 mins       ██████████████████████░░░   87.10 % 
+SMALC-AD26               27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.42 % 
+Website-VantTec          14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.47 % 
 
 💻 Operating System: 
-Windows                  5 hrs 7 mins        █████████████████████████   100.00 % 
+Windows                  5 hrs 20 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 31 mins (29.81%)
+⏱ AI Coding Time: 1 hr 46 mins (33.1%)
 
-✍️ 196 lines written by AI, 401 lines written by hand (32.83% AI-written)
+✍️ 196 lines written by AI, 418 lines written by hand (31.92% AI-written)
 
-🔤 318,175 Input Tokens, 38,094 Output Tokens
+🔤 464,156 Input Tokens, 67,702 Output Tokens
 
-💵 $1.23 Estimated AI Cost This Week
+💵 $2.12 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 42 AI Prompts
+🧠 5 AI Sessions, 44 AI Prompts
 
 Sonnet                   196 lines           ██████████████████████░░░   88.29 % 
 GPT                      26 lines            ███░░░░░░░░░░░░░░░░░░░░░░   11.71 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 32.83% of written lines came from AI
-📝 Concise Prompter — average 118 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
-🔍 Hands-On Reviewer — 68.47% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 31.92% of written lines came from AI
+📝 Concise Prompter — average 124 characters per prompt
+🔁 Iterative Prompter — average 9 prompts per session
+🔍 Hands-On Reviewer — 67.01% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -182,7 +182,7 @@ GPT                      26 lines            ███░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 07:43:01 UTC
+ Last Updated on 14/12/2026 08:12:53 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
