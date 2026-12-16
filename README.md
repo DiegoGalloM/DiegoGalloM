@@ -86,7 +86,7 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-133%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-134%20hrs%209%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-77%20hrs%2034%20mins-blue?style=flat)
 
@@ -109,21 +109,21 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1036 commits        ███████████░░░░░░░░░░░░░░   43.77 % 
-🌆 Daytime                733 commits         ████████░░░░░░░░░░░░░░░░░   30.97 % 
-🌃 Evening                492 commits         █████░░░░░░░░░░░░░░░░░░░░   20.79 % 
-🌙 Night                  106 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
+🌞 Morning                1040 commits        ███████████░░░░░░░░░░░░░░   43.53 % 
+🌆 Daytime                744 commits         ████████░░░░░░░░░░░░░░░░░   31.14 % 
+🌃 Evening                494 commits         █████░░░░░░░░░░░░░░░░░░░░   20.68 % 
+🌙 Night                  111 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   426 commits         ████░░░░░░░░░░░░░░░░░░░░░   18.00 % 
-Tuesday                  477 commits         █████░░░░░░░░░░░░░░░░░░░░   20.15 % 
-Wednesday                269 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
-Thursday                 325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
-Friday                   453 commits         █████░░░░░░░░░░░░░░░░░░░░   19.14 % 
-Saturday                 283 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.96 % 
-Sunday                   134 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
+Monday                   426 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.83 % 
+Tuesday                  484 commits         █████░░░░░░░░░░░░░░░░░░░░   20.26 % 
+Wednesday                278 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
+Thursday                 325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
+Friday                   458 commits         █████░░░░░░░░░░░░░░░░░░░░   19.17 % 
+Saturday                 283 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.85 % 
+Sunday                   135 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
 ```
 
 
@@ -181,7 +181,7 @@ Sonnet                   0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 14:21:32 UTC
+ Last Updated on 16/12/2026 08:48:52 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
