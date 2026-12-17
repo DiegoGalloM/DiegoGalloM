@@ -133,31 +133,31 @@ Sunday                   135 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      6 hrs 54 mins       ████████████████████████░   95.79 % 
-JavaScript               15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.67 % 
-Other                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
+C++                      8 hrs 2 mins        ████████████████████████░   96.36 % 
+JavaScript               15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+Other                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
 CSS                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 6 mins        █████████████████████░░░░   84.71 % 
-Copilot CLI              41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
-Claude Code              14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
-Copilot                  9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
+VS Code                  7 hrs 14 mins       ██████████████████████░░░   86.79 % 
+Copilot CLI              41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
+Claude Code              14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+Copilot                  9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.94 % 
 
 🐱‍💻 Projects: 
-VS-Code                  6 hrs 56 mins       ████████████████████████░   96.22 % 
-Website-VantTec          16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
+VS-Code                  8 hrs 4 mins        ████████████████████████░   96.74 % 
+Website-VantTec          16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.26 % 
 
 💻 Operating System: 
-Windows                  7 hrs 12 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 20 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 22 mins (18.98%)
+⏱ AI Coding Time: 1 hr 22 mins (16.4%)
 
-✍️ 0 lines written by AI, 583 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 675 lines written by hand (0.0% AI-written)
 
 🔤 334,790 Input Tokens, 256,554 Output Tokens
 
@@ -172,7 +172,7 @@ Sonnet                   0 lines             ░░░░░░░░░░░�
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
 📝 Concise Prompter — average 136 characters per prompt
 🔁 Iterative Prompter — average 8 prompts per session
-🔍 Hands-On Reviewer — 96.05% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 96.62% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -180,7 +180,7 @@ Sonnet                   0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 00:33:57 UTC
+ Last Updated on 17/12/2026 22:26:26 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
