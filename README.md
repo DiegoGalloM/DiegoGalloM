@@ -133,45 +133,45 @@ Sunday                   136 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      6 hrs 18 mins       ████████████████████░░░░░   80.53 % 
-JavaScript               1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
-Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
-Git Config               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.67 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+C++                      4 hrs 34 mins       ███████████████████░░░░░░   76.37 % 
+JavaScript               59 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.59 % 
+Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
+Git Config               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 43 mins       █████████████████████░░░░   85.81 % 
-Claude Code              1 hr 6 mins         ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+VS Code                  4 hrs 59 mins       █████████████████████░░░░   83.28 % 
+Claude Code              1 hr                ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
 
 🐱‍💻 Projects: 
-VS-Code                  6 hrs 18 mins       ████████████████████░░░░░   80.53 % 
-Website-VantTec          1 hr 31 mins        █████░░░░░░░░░░░░░░░░░░░░   19.47 % 
+VS-Code                  4 hrs 34 mins       ███████████████████░░░░░░   76.37 % 
+Website-VantTec          1 hr 24 mins        ██████░░░░░░░░░░░░░░░░░░░   23.63 % 
 
 💻 Operating System: 
-Windows                  7 hrs 49 mins       █████████████████████████   100.00 % 
+Windows                  5 hrs 59 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 20 mins (17.1%)
+⏱ AI Coding Time: 1 hr 13 mins (20.52%)
 
-✍️ 1,146 lines written by AI, 503 lines written by hand (69.5% AI-written)
+✍️ 1,146 lines written by AI, 353 lines written by hand (76.45% AI-written)
 
-🔤 550,469 Input Tokens, 143,385 Output Tokens
+🔤 512,363 Input Tokens, 126,058 Output Tokens
 
-💵 $8.02 Estimated AI Cost This Week
+💵 $7.58 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 13 AI Prompts
+🧠 5 AI Sessions, 12 AI Prompts
 
 Opus                     1,153 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 69.5% of written lines came from AI
-📚 Verbose Prompter — average 1,686 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 32.49% of changed lines were hand-edited
+🤖 AI-Driven — 76.45% of written lines came from AI
+📚 Verbose Prompter — average 1,799 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🚀 High AI Trust — 25.32% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -179,7 +179,7 @@ Sonnet                   0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 19/12/2026 21:39:29 UTC
+ Last Updated on 20/12/2026 21:54:51 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
