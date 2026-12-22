@@ -92,13 +92,13 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.77%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.78%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 313.5 kB Used in GitHub's Storage 
+> 📦 313.6 kB Used in GitHub's Storage 
  > 
-> 🏆 533 Contributions in the Year 2026
+> 🏆 534 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -109,21 +109,21 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1049 commits        ███████████░░░░░░░░░░░░░░   43.06 % 
-🌆 Daytime                768 commits         ████████░░░░░░░░░░░░░░░░░   31.53 % 
-🌃 Evening                498 commits         █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
-🌙 Night                  121 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
+🌞 Morning                1058 commits        ███████████░░░░░░░░░░░░░░   42.56 % 
+🌆 Daytime                795 commits         ████████░░░░░░░░░░░░░░░░░   31.98 % 
+🌃 Evening                502 commits         █████░░░░░░░░░░░░░░░░░░░░   20.19 % 
+🌙 Night                  131 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   427 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.53 % 
-Tuesday                  498 commits         █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
-Wednesday                296 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
-Thursday                 325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
-Friday                   469 commits         █████░░░░░░░░░░░░░░░░░░░░   19.25 % 
-Saturday                 284 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
-Sunday                   137 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
+Monday                   427 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
+Tuesday                  518 commits         █████░░░░░░░░░░░░░░░░░░░░   20.84 % 
+Wednesday                314 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
+Thursday                 325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
+Friday                   479 commits         █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
+Saturday                 284 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.42 % 
+Sunday                   139 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.59 % 
 ```
 
 
@@ -133,30 +133,30 @@ Sunday                   137 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      3 hrs 57 mins       ██████████████████░░░░░░░   73.64 % 
-JavaScript               59 mins             █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
-Markdown                 20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 % 
-Git Config               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
+C++                      3 hrs 2 mins        █████████████████░░░░░░░░   68.29 % 
+JavaScript               59 mins             ██████░░░░░░░░░░░░░░░░░░░   22.26 % 
+Markdown                 20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
+Git Config               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.28 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 21 mins       ████████████████████░░░░░   81.34 % 
-Claude Code              1 hr                █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
+VS Code                  3 hrs 27 mins       ███████████████████░░░░░░   77.56 % 
+Claude Code              1 hr                ██████░░░░░░░░░░░░░░░░░░░   22.44 % 
 
 🐱‍💻 Projects: 
-VS-Code                  3 hrs 57 mins       ██████████████████░░░░░░░   73.64 % 
-Website-VantTec          1 hr 24 mins        ███████░░░░░░░░░░░░░░░░░░   26.36 % 
+VS-Code                  3 hrs 2 mins        █████████████████░░░░░░░░   68.29 % 
+Website-VantTec          1 hr 24 mins        ████████░░░░░░░░░░░░░░░░░   31.71 % 
 
 💻 Operating System: 
-Windows                  5 hrs 21 mins       █████████████████████████   100.00 % 
+Windows                  4 hrs 27 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 13 mins (22.9%)
+⏱ AI Coding Time: 1 hr 13 mins (27.54%)
 
-✍️ 1,146 lines written by AI, 308 lines written by hand (78.82% AI-written)
+✍️ 1,146 lines written by AI, 201 lines written by hand (85.08% AI-written)
 
 🔤 512,363 Input Tokens, 126,058 Output Tokens
 
@@ -168,10 +168,10 @@ Opus                     1,153 lines         ███████████�
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 78.82% of written lines came from AI
+🤖 AI-Driven — 85.08% of written lines came from AI
 📚 Verbose Prompter — average 2,079 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 22.82% of changed lines were hand-edited
+🚀 High AI Trust — 16.27% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -179,7 +179,7 @@ Sonnet                   0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 22/12/2026 01:00:07 UTC
+ Last Updated on 22/12/2026 23:31:02 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
