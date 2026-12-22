@@ -86,9 +86,9 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 ## Coding Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-138%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-138%20hrs%2046%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-78%20hrs%2040%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-78%20hrs%2047%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -98,7 +98,7 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 
 > 📦 313.5 kB Used in GitHub's Storage 
  > 
-> 🏆 532 Contributions in the Year 2026
+> 🏆 533 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -109,21 +109,21 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1045 commits        ███████████░░░░░░░░░░░░░░   43.31 % 
-🌆 Daytime                756 commits         ████████░░░░░░░░░░░░░░░░░   31.33 % 
-🌃 Evening                496 commits         █████░░░░░░░░░░░░░░░░░░░░   20.56 % 
-🌙 Night                  116 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.81 % 
+🌞 Morning                1049 commits        ███████████░░░░░░░░░░░░░░   43.06 % 
+🌆 Daytime                768 commits         ████████░░░░░░░░░░░░░░░░░   31.53 % 
+🌃 Evening                498 commits         █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
+🌙 Night                  121 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   426 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Tuesday                  491 commits         █████░░░░░░░░░░░░░░░░░░░░   20.35 % 
-Wednesday                287 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.89 % 
-Thursday                 325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-Friday                   464 commits         █████░░░░░░░░░░░░░░░░░░░░   19.23 % 
-Saturday                 284 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.77 % 
-Sunday                   136 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
+Monday                   427 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.53 % 
+Tuesday                  498 commits         █████░░░░░░░░░░░░░░░░░░░░   20.44 % 
+Wednesday                296 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
+Thursday                 325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.34 % 
+Friday                   469 commits         █████░░░░░░░░░░░░░░░░░░░░   19.25 % 
+Saturday                 284 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
+Sunday                   137 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
 ```
 
 
@@ -133,45 +133,45 @@ Sunday                   136 commits         █░░░░░░░░░░�
 🕑︎ Time Zone: America/Bogota
 
 💬 Programming Languages: 
-C++                      4 hrs 34 mins       ███████████████████░░░░░░   76.37 % 
-JavaScript               59 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.59 % 
-Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
-Git Config               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
-Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.21 % 
+C++                      3 hrs 57 mins       ██████████████████░░░░░░░   73.64 % 
+JavaScript               59 mins             █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
+Markdown                 20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.51 % 
+Git Config               3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.97 % 
+Text                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 59 mins       █████████████████████░░░░   83.28 % 
-Claude Code              1 hr                ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
+VS Code                  4 hrs 21 mins       ████████████████████░░░░░   81.34 % 
+Claude Code              1 hr                █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
 
 🐱‍💻 Projects: 
-VS-Code                  4 hrs 34 mins       ███████████████████░░░░░░   76.37 % 
-Website-VantTec          1 hr 24 mins        ██████░░░░░░░░░░░░░░░░░░░   23.63 % 
+VS-Code                  3 hrs 57 mins       ██████████████████░░░░░░░   73.64 % 
+Website-VantTec          1 hr 24 mins        ███████░░░░░░░░░░░░░░░░░░   26.36 % 
 
 💻 Operating System: 
-Windows                  5 hrs 59 mins       █████████████████████████   100.00 % 
+Windows                  5 hrs 21 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 13 mins (20.52%)
+⏱ AI Coding Time: 1 hr 13 mins (22.9%)
 
-✍️ 1,146 lines written by AI, 353 lines written by hand (76.45% AI-written)
+✍️ 1,146 lines written by AI, 308 lines written by hand (78.82% AI-written)
 
 🔤 512,363 Input Tokens, 126,058 Output Tokens
 
 💵 $7.58 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 12 AI Prompts
+🧠 4 AI Sessions, 10 AI Prompts
 
 Opus                     1,153 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 76.45% of written lines came from AI
-📚 Verbose Prompter — average 1,799 characters per prompt
+🤖 AI-Driven — 78.82% of written lines came from AI
+📚 Verbose Prompter — average 2,079 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 25.32% of changed lines were hand-edited
+🚀 High AI Trust — 22.82% of changed lines were hand-edited
 ```
 
 **Timeline**
@@ -179,7 +179,7 @@ Sonnet                   0 lines             ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 20/12/2026 21:54:51 UTC
+ Last Updated on 22/12/2026 01:00:07 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
