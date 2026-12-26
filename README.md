@@ -92,13 +92,13 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.79%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.86%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 313.7 kB Used in GitHub's Storage 
  > 
-> 🏆 611 Contributions in the Year 2026
+> 🏆 623 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -109,21 +109,21 @@ Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabas
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1058 commits        ██████████░░░░░░░░░░░░░░░   41.20 % 
-🌆 Daytime                795 commits         ████████░░░░░░░░░░░░░░░░░   30.96 % 
-🌃 Evening                584 commits         ██████░░░░░░░░░░░░░░░░░░░   22.74 % 
-🌙 Night                  131 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.10 % 
+🌞 Morning                1132 commits        ██████████░░░░░░░░░░░░░░░   40.56 % 
+🌆 Daytime                882 commits         ████████░░░░░░░░░░░░░░░░░   31.60 % 
+🌃 Evening                611 commits         █████░░░░░░░░░░░░░░░░░░░░   21.89 % 
+🌙 Night                  166 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   427 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.63 % 
-Tuesday                  600 commits         ██████░░░░░░░░░░░░░░░░░░░   23.36 % 
-Wednesday                314 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.23 % 
-Thursday                 325 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
-Friday                   479 commits         █████░░░░░░░░░░░░░░░░░░░░   18.65 % 
-Saturday                 284 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.06 % 
-Sunday                   139 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
+Monday                   428 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
+Tuesday                  650 commits         ██████░░░░░░░░░░░░░░░░░░░   23.29 % 
+Wednesday                377 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+Thursday                 336 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
+Friday                   517 commits         █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
+Saturday                 337 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
+Sunday                   146 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
 ```
 
 
@@ -176,7 +176,7 @@ Sonnet                   162 lines           ███████████�
 ![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
 
 
- Last Updated on 25/12/2026 23:11:36 UTC
+ Last Updated on 26/12/2026 22:20:47 UTC
 <!--END_SECTION:waka-->
 
 <img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
