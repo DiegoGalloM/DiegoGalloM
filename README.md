@@ -1,194 +1,56 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1B3329&height=150&text=Diego%20Gallo&fontColor=E8C97A&fontSize=55&fontAlignY=40&animation=fadeIn" />
+  <a href="https://www.linkedin.com/in/diegogallom/"><img src="assets/header.svg" width="100%" alt="Diego Gallo, Computer Science student at Tecnológico de Monterrey" /></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=20&pause=1200&color=E8C97A&background=1B3329&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+Student;Founder+and+Developer%2C+Adesse;Building+automation+with+n8n+and+WhatsApp+API;Web+Developer%2C+VantTec" />
-</p>
+I build web apps, embedded systems and simulations, and I like knowing how every layer works. I study at Tecnológico de Monterrey in Mexico (GPA 98.91/100, top 1% of the School of Engineering and Sciences, graduating June 2029), where I'm one of 30 students in CODEX, the School's excellence group.
 
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
-
-## About
-
-I like understanding systems end to end. I'm currently exploring frontend design, git workflows, backend development, full-stack development, physical simulations, and project management — building hands-on in each rather than just reading about them. Where I've gone deepest is automation: I design and ship n8n + WhatsApp API workflows that qualify leads and save businesses real time and money, which is the core of what I'm building at Adesse.
-
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
-
-## Experience
-
-**Founder & Developer — Adesse**
-Building automation systems with n8n and the WhatsApp API that qualify leads and save businesses time and money.
-
-**Web Developer — [VantTec](https://github.com/vanttec)**
-VantTec is a multidisciplinary student team at Tecnológico de Monterrey that designs, builds, and programs unmanned autonomous vehicles. I build and maintain the team's official website (React).
-
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
-
-## Education
-
-**Tecnológico de Monterrey** — B.S. in Computer Science
-High-performing student — GPA 99/100
-
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
+**Looking for a Summer 2027 software engineering internship.** The best way to reach me is [LinkedIn](https://www.linkedin.com/in/diegogallom/).
 
 ## Projects
 
-**[Hermes](https://github.com/DiegoGalloM/Hermes)**
-AI-powered news pipeline: collects stories from NewsAPI and RSS, curates and summarizes them with the Claude API, and delivers a daily digest straight to Telegram.
-
-**[CSV-Analyzer](https://github.com/DiegoGalloM/CSV-Analyzer)**
-Interactive C++20 CSV analysis tool with adaptive type detection, template metaprogramming (`std::variant`), and statistical summaries rendered as ASCII histograms. Final project for Object-Oriented Programming.
-
-**[Electromagnetic Particle Confinement](https://github.com/DiegoGalloM/Proyeto-Reto-Magn-tico)** · [live demo](https://magchallenge.netlify.app)
-Simulated a charged particle confined by magnetic fields — from the Lorentz force to a 3D tokamak reactor. Implemented the RK4 integrator and the active, sectorized control system that keeps the particle confined in real time.
-
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
-
-## Hackathons
-
-🏆 **HackMTY — [Smart Intelligence](https://github.com/Tabo462/Hackmty_Smart_Intelligence)** — 1st place
-Airline catering analytics platform (FastAPI, Snowflake, Random Forest, Gemini AI). My part: API integrations and the frontend. Team project — full credit to the team in the repo.
-
-🏆 **Capital One Sprint — [MatchUp](https://github.com/Fernando-Mauro/sprint-capital-one)** — 1st place
-Pick-up sports matchup app (Next.js, Supabase). My part: backend and the Supabase database. Team project — full credit to the team in the repo.
-
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
-
-## Tech Stack
-
 <p align="center">
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white" />
-  <img src="https://img.shields.io/badge/-MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <a href="https://github.com/Fernando-Mauro/sprint-capital-one"><img src="assets/matchup.svg" width="335" alt="MatchUp: 1st of 30 teams at the Capital One Sprint. Pick-up sports app built in 8 hours. I designed the database schema and the live match chat. Next.js, Supabase, PostgreSQL." /></a>
+  <a href="https://devpost.com/software/smartplate-frd9w6"><img src="assets/hackmty2025.svg" width="335" alt="HackMTY 2025: won Best Use of Snowflake API among more than 1,000 participants. Demand planning for airline catering. I built the landing page and a voice assistant prototype. FastAPI, Snowflake, Gemini, ElevenLabs." /></a>
+  <img src="assets/sorty.svg" width="335" alt="Sorty: 2nd of more than 50 projects, Best IoT Project. A bin that sees trash and opens the right lid. I led the team of 5 and wrote a Flask API for it. Python, Flask, MySQL, ESP32-CAM." />
+  <a href="https://github.com/DiegoGalloM/HackMTY2026"><img src="assets/hackmty2026.svg" width="335" alt="HackMTY 2026: cash flow app for small businesses. I wrote 157 of its 295 automated tests, built its React onboarding and set up its CI checks. React, FastAPI, pytest, GitHub Actions." /></a>
+  <a href="https://github.com/DiegoGalloM/enlaza"><img src="assets/enlaza.svg" width="335" alt="Enlaza: learn Colombian Sign Language by signing. Your camera checks each sign as you practice, and the video never leaves your device. React, TypeScript, MediaPipe." /></a>
+  <a href="https://github.com/DiegoGalloM/CSV-Analyzer"><img src="assets/csv-analyzer.svg" width="335" alt="CSV-Analyzer: C++20 tool used on files of up to 619K rows. It detects column types on its own. I wrote the statistics, the histograms and the reports." /></a>
 </p>
+<p align="center"><sub>In the first four cards, each dot is one team, participant, project or test. All of these except Enlaza were team projects.</sub></p>
 
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
+**More work**
 
-## GitHub Stats
+- [Electromagnetic confinement](https://github.com/DiegoGalloM/Proyeto-Reto-Magn-tico): a MATLAB simulation of a charged particle, from the Lorentz force to a 3D tokamak. I wrote the RK4 integrator and the active control system. It inspired the drawing at the top.
+- [Hermes](https://github.com/DiegoGalloM/Hermes): a Python pipeline that picks and summarizes news with the Claude API and sends a digest to Telegram.
+- [ICPC practice](https://github.com/DiegoGalloM/ICPC): my C++ solutions. My team placed about 200th of 1,500 in ICPC's first qualifier.
+- [SMALC](https://github.com/DiegoGalloM/SMALC-AD26): material from a 12-week drone programming course I taught with five other instructors.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DiegoGalloM&show_icons=true&hide_border=true&bg_color=1B3329&title_color=E8C97A&text_color=FAF6EC&icon_color=E8C97A" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=DiegoGalloM&hide_border=true&background=1B3329&ring=E8C97A&fire=E8C97A&currStreakNum=FAF6EC&sideNums=FAF6EC&currStreakLabel=E8C97A&sideLabels=FAF6EC&dates=FAF6EC" />
-</p>
+## Experience
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=DiegoGalloM&style=flat-square&color=E8C97A&label=Profile+views" />
-</p>
+**Web Developer, [VantTec](https://github.com/vanttec/Website-VantTec)** (May 2026 to present)<br>
+I designed and coded five homepage sections of [vanttec.com](https://www.vanttec.com), fixed the page on phones and tablets, and added the analytics that now show more than 500 visitors a month.
 
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
+**SWARM Project Manager, VantTec** (July to October 2026)<br>
+I led a 12-person team across mechanics, electronics and software, working with a fleet of 30 to 36 drones.
 
-## Coding Activity
+## Tools
 
-<!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-139%20hrs%2018%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-79%20hrs%2029%20mins-blue?style=flat)
-
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-5.86%20million%20lines%20of%20code-blue?style=flat)
-
-**🐱 My GitHub Data** 
-
-> 📦 313.7 kB Used in GitHub's Storage 
- > 
-> 🏆 623 Contributions in the Year 2026
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 13 Public Repositories 
- > 
-> 🔑 13 Private Repositories 
- > 
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                1132 commits        ██████████░░░░░░░░░░░░░░░   40.56 % 
-🌆 Daytime                882 commits         ████████░░░░░░░░░░░░░░░░░   31.60 % 
-🌃 Evening                611 commits         █████░░░░░░░░░░░░░░░░░░░░   21.89 % 
-🌙 Night                  166 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.95 % 
-```
-📅 **I'm Most Productive on Tuesday** 
-
-```text
-Monday                   428 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.34 % 
-Tuesday                  650 commits         ██████░░░░░░░░░░░░░░░░░░░   23.29 % 
-Wednesday                377 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
-Thursday                 336 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.04 % 
-Friday                   517 commits         █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
-Saturday                 337 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
-Sunday                   146 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.23 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: America/Bogota
-
-💬 Programming Languages: 
-JavaScript               34 mins             ███████████████░░░░░░░░░░   60.26 % 
-Other                    17 mins             ████████░░░░░░░░░░░░░░░░░   30.18 % 
-Git Config               5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   09.36 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 % 
-
-🔥 Editors: 
-Claude Code              47 mins             █████████████████████░░░░   82.45 % 
-VS Code                  10 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.55 % 
-
-🐱‍💻 Projects: 
-Website-VantTec          57 mins             █████████████████████████   100.00 % 
-
-💻 Operating System: 
-Windows                  57 mins             █████████████████████████   100.00 % 
-```
-
-🤖 **AI Coding This Week** 
-
-```text
-⏱ AI Coding Time: 49 mins (85.59%)
-
-✍️ 142 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 215,473 Input Tokens, 51,820 Output Tokens
-
-💵 $1.59 Estimated AI Cost This Week
-
-🧠 3 AI Sessions, 15 AI Prompts
-
-Sonnet                   162 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 173 characters per prompt
-🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 1.82% of changed lines were hand-edited
-```
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/main/assets/bar_graph.png)
-
-
- Last Updated on 26/12/2026 22:20:47 UTC
-<!--END_SECTION:waka-->
-
-<img width="100%" height="4" src="https://capsule-render.vercel.app/api?type=rect&color=0:1B3329,100:E8C97A&height=4" />
-
-## Activity
-
-<p align="center">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/output/snake.svg" />
+<p>
+  <img src="assets/tools/cplusplus.svg" height="36" alt="C++" />
+  <img src="assets/tools/python.svg" height="36" alt="Python" />
+  <img src="assets/tools/typescript.svg" height="36" alt="TypeScript" />
+  <img src="assets/tools/javascript.svg" height="36" alt="JavaScript" />
+  <img src="assets/tools/react.svg" height="36" alt="React" />
+  <img src="assets/tools/nextdotjs.svg" height="36" alt="Next.js" />
+  <img src="assets/tools/fastapi.svg" height="36" alt="FastAPI" />
+  <img src="assets/tools/flask.svg" height="36" alt="Flask" />
+  <img src="assets/tools/opencv.svg" height="36" alt="OpenCV" />
+  <img src="assets/tools/postgresql.svg" height="36" alt="PostgreSQL" />
+  <img src="assets/tools/mysql.svg" height="36" alt="MySQL" />
+  <img src="assets/tools/supabase.svg" height="36" alt="Supabase" />
+  <img src="assets/tools/githubactions.svg" height="36" alt="GitHub Actions" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=1B3329&height=100&section=footer&animation=fadeIn" />
+  <img width="100%" alt="A snake moving across my contribution graph" src="https://raw.githubusercontent.com/DiegoGalloM/DiegoGalloM/output/snake.svg" />
 </p>
-
-<p align="center"><sub>Beyond code: philosophy, functional fitness, discretionary trading, and documenting the process.</sub></p>
